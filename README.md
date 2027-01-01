@@ -1,4 +1,4 @@
-# C Sathvika | Java Full Stack Developer | Spring Boot, React, SQL, DSA
+# CH Sathvika | Java Full Stack Developer | Spring Boot, React, SQL, DSA
 
 B.Tech Computer Science and Engineering student at KL University, looking for software engineer placement roles.
 
@@ -33,3 +33,7 @@ Subscription billing built as microservices, with automatic monthly renewal and 
 A study planner with subjects, deadlines, priorities and a progress dashboard.
 
 `React` `Node.js` `Express` `MongoDB`
+
+## Beyond Code
+
+**Creator of [GrowInDeep](https://www.youtube.com/@growindeep)**, a YouTube channel with 28K+ subscribers helping students with study strategies, motivation and college guidance.
